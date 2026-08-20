@@ -1,0 +1,6 @@
+{
+  "name": "CEMX INDIA – RMC Stock Management System",
+  "description": "Modern industrial stock management system for Ready-Mix Concrete plants with live telemetry, inline stock editing, automated closing calculations, Supabase integration, and multi-format reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
